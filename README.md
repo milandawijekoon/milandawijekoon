@@ -28,7 +28,7 @@ I'm available for freelance projects, contract work, and collaborations. Whether
 
 <br>
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-4285F4?style=flat&logo=googlechrome&logoColor=white)](https://milandawijekoon.github.io/)
+[![Portfolio](https://img.shields.io/badge/Portfolio-292352?style=flat&logo=googlechrome&logoColor=bbb5fd)](https://milandawijekoon.github.io/)
 [![Send an Email](https://img.shields.io/badge/Send_an_Email-EA4335?style=flat&logo=gmail&logoColor=white)](mailto:milandawijekoon@gmail.com)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://linkedin.com/in/milandawijekoon)
 
